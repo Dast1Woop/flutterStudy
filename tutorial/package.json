@@ -1,0 +1,16 @@
+{
+  "name": "flutter-compare-tutorial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flutter 对比 SwiftUI / RxSwift 的 W3Schools 风格中文教程（餐厅故事版）",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.48"
+  }
+}
