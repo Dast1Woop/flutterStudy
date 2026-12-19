@@ -22,6 +22,9 @@ features:
   - icon: 🔁
     title: 对照 RxSwift
     details: Future / Stream 对应 Single / Observable，运算符、冷热流、DisposeBag 一一对照。
+  - icon: 🏭
+    title: Riverpod 详解
+    details: 12 章讲透 Provider、Notifier、AsyncValue、family、代码生成、测试，并附带可运行的点餐 App 实战。
   - icon: 🧪
     title: 贴着仓库示例
     details: 结合本仓库的 state_manager、parent_manage_state、startup_woop、cupertino_Test 真实代码讲解。

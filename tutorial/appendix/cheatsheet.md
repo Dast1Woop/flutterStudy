@@ -28,6 +28,22 @@
   ["订阅并刷新", "`context.watch` / `Consumer` / `BlocBuilder`", "自动", "`bind(to:)`"]
 ]' />
 
+## Riverpod
+
+<Compare :rows='[
+  ["菜谱卡", "`Provider` / `FutureProvider` / `StreamProvider`", "计算属性 / `.task`", "`Observable` 函数"],
+  ["有主厨的料理台", "`NotifierProvider` / `AsyncNotifierProvider`", "`@Observable` 类", "ViewModel + Relay"],
+  ["中央冷柜", "`ProviderScope`", "`.environment` 注入树", "依赖注入容器"],
+  ["盯屏 / 喊话 / 听铃", "`ref.watch` / `ref.read` / `ref.listen`", "读属性 / 调方法 / `.onChange`", "`bind` / `accept` / `do(onNext:)`"],
+  ["电子屏三态", "`AsyncValue`", "`enum Load<T>`", "`materialize()`"],
+  ["按桌号做菜", "`family`", "带参数初始化", "工厂函数"],
+  ["没人点就清掉", "`autoDispose` / `keepAlive`", "视图销毁释放", "`DisposeBag`"],
+  ["换试吃版", "`overrides`", "`.environment(\\.repo, Fake())`", "注入假 `Observable`"],
+  ["试菜", "`ProviderContainer.test()`", "XCTest", "`RxTest`"]
+]' />
+
+详见 [Riverpod 详解](/riverpod/intro) 与 [总表](/riverpod/summary)。
+
 ## 异步与响应式
 
 <Compare :rows='[

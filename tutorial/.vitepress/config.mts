@@ -28,7 +28,24 @@ const sidebar = [
     ]
   },
   {
-    text: '4. 异步与响应式：后厨出餐',
+    text: '4. Riverpod 详解：中央厨房',
+    items: [
+      { text: '简介与安装', link: '/riverpod/intro' },
+      { text: '六种 Provider：菜谱卡', link: '/riverpod/providers' },
+      { text: 'Consumer 与 ref：对讲机', link: '/riverpod/consumer' },
+      { text: 'Notifier：主厨与账本', link: '/riverpod/notifier' },
+      { text: '异步：AsyncValue 电子屏', link: '/riverpod/async' },
+      { text: 'family 与 autoDispose', link: '/riverpod/family-dispose' },
+      { text: '组合、依赖注入与 override', link: '/riverpod/combining' },
+      { text: '代码生成 @riverpod', link: '/riverpod/codegen' },
+      { text: '副作用与 Mutation', link: '/riverpod/side-effects' },
+      { text: '实战：点餐 App', link: '/riverpod/practice' },
+      { text: '测试', link: '/riverpod/testing' },
+      { text: '总表、迁移与常见坑', link: '/riverpod/summary' }
+    ]
+  },
+  {
+    text: '5. 异步与响应式：后厨出餐',
     items: [
       { text: 'Future：取餐小票', link: '/async/future' },
       { text: 'Stream：传菜带', link: '/async/stream' },
@@ -38,7 +55,7 @@ const sidebar = [
     ]
   },
   {
-    text: '5. 进阶',
+    text: '6. 进阶',
     items: [
       { text: '导航：领位员', link: '/advanced/navigation' },
       { text: 'Material 与 Cupertino', link: '/advanced/cupertino' },
@@ -69,6 +86,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '开始学习', link: '/intro/overview' },
       { text: '状态管理', link: '/state/stateless-stateful' },
+      { text: 'Riverpod', link: '/riverpod/intro' },
       { text: '异步与 Rx', link: '/async/future' },
       { text: '速查表', link: '/appendix/cheatsheet' }
     ],

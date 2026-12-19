@@ -106,6 +106,10 @@ viewModel.count
   ["内部本质", "`InheritedWidget` + `Listenable` / `Stream`", "Combine `ObservableObjectPublisher`", "`Observable`"]
 ]' />
 
+::: tip 想深入 Riverpod？
+Riverpod 是 Provider 包作者重新设计的下一代方案，已经有一个独立的 12 章详解：[Riverpod 简介与安装](/riverpod/intro)，从 Provider 种类一路讲到测试与点餐实战。
+:::
+
 ## 怎么选？
 
 | 场景 | 推荐 |

@@ -17,6 +17,7 @@
 | --- | --- | --- |
 | 列表与网络请求 | 用 `http` 包获取菜单，`FutureBuilder` 展示 | SwiftUI `.task` + `URLSession` |
 | Provider 管理购物车 | 把 `parent_manage_state` 的 `_active` 抽成 `ChangeNotifier` | `ObservableObject` |
+| Riverpod 点餐 App | 跟着 [Riverpod 详解](/riverpod/intro) 的实战章节做，再改成 `@riverpod` 代码生成版 | `@Observable` + 依赖注入 |
 | 搜索框防抖 | `rxdart` 的 `debounceTime` + `switchMap` | RxSwift `debounce` + `flatMapLatest` |
 | 导航 | 菜单页 → 详情页 → 带回结果 | `NavigationStack` |
 | 本地存储 | `shared_preferences` / `sqflite` / `drift` | `UserDefaults` / CoreData / SwiftData |
